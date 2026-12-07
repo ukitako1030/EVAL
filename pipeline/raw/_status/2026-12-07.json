@@ -1,0 +1,237 @@
+[
+  {
+    "id": "arena-text",
+    "status": "ok",
+    "count": 8077,
+    "ms": 1254
+  },
+  {
+    "id": "arena-text-style",
+    "status": "ok",
+    "count": 7354,
+    "ms": 1602
+  },
+  {
+    "id": "arena-legacy",
+    "status": "skipped",
+    "count": 0,
+    "error": "static source (imported by script)",
+    "ms": 0
+  },
+  {
+    "id": "arena-coding",
+    "status": "ok",
+    "count": 7176,
+    "ms": 620
+  },
+  {
+    "id": "arena-coding-raw",
+    "status": "ok",
+    "count": 7655,
+    "ms": 683
+  },
+  {
+    "id": "arena-webdev",
+    "status": "ok",
+    "count": 1275,
+    "ms": 379
+  },
+  {
+    "id": "arena-t2i",
+    "status": "ok",
+    "count": 944,
+    "ms": 193
+  },
+  {
+    "id": "arena-image-edit",
+    "status": "ok",
+    "count": 631,
+    "ms": 102
+  },
+  {
+    "id": "arena-t2v",
+    "status": "ok",
+    "count": 509,
+    "ms": 103
+  },
+  {
+    "id": "arena-i2v",
+    "status": "ok",
+    "count": 512,
+    "ms": 132
+  },
+  {
+    "id": "epoch-eci",
+    "status": "ok",
+    "count": 264,
+    "ms": 125
+  },
+  {
+    "id": "epoch-terminalbench",
+    "status": "ok",
+    "count": 202,
+    "ms": 179
+  },
+  {
+    "id": "epoch-swebench",
+    "status": "ok",
+    "count": 35,
+    "ms": 2
+  },
+  {
+    "id": "epoch-metr",
+    "status": "ok",
+    "count": 45,
+    "ms": 3
+  },
+  {
+    "id": "epoch-vending",
+    "status": "ok",
+    "count": 75,
+    "ms": 2
+  },
+  {
+    "id": "epoch-apex",
+    "status": "ok",
+    "count": 72,
+    "ms": 3
+  },
+  {
+    "id": "epoch-osworld",
+    "status": "ok",
+    "count": 20,
+    "ms": 1
+  },
+  {
+    "id": "epoch-osworld2",
+    "status": "ok",
+    "count": 16,
+    "ms": 2
+  },
+  {
+    "id": "swebench",
+    "status": "ok",
+    "count": 47,
+    "ms": 359
+  },
+  {
+    "id": "aider-edit",
+    "status": "ok",
+    "count": 96,
+    "ms": 140
+  },
+  {
+    "id": "aider-polyglot",
+    "status": "ok",
+    "count": 66,
+    "ms": 117
+  },
+  {
+    "id": "livebench-coding",
+    "status": "failed",
+    "count": 0,
+    "error": "HTTP 404 for https://raw.githubusercontent.com/LiveBench/LiveBench/main/livebench/common.py (404: Not Found)",
+    "ms": 90
+  },
+  {
+    "id": "osworld",
+    "status": "ok",
+    "count": 37,
+    "ms": 250
+  },
+  {
+    "id": "tau2",
+    "status": "ok",
+    "count": 92,
+    "ms": 248
+  },
+  {
+    "id": "vbench",
+    "status": "ok",
+    "count": 75,
+    "ms": 436
+  },
+  {
+    "id": "tts-arena",
+    "status": "ok",
+    "count": 44,
+    "ms": 843
+  },
+  {
+    "id": "music-arena",
+    "status": "failed",
+    "count": 0,
+    "error": "HTTP 403 for https://api.github.com/repos/gclef-cmu/music-arena/contents/components/frontend/ma_frontend/leaderboard ({\"message\":\"API rate limit exceeded for 3.42.157.139. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)\",\"documentation_url\":\"ht)",
+    "ms": 48
+  },
+  {
+    "id": "designarena-image",
+    "status": "skipped",
+    "count": 0,
+    "error": "missing env: DESIGNARENA_API_KEY",
+    "ms": 0
+  },
+  {
+    "id": "designarena-video",
+    "status": "skipped",
+    "count": 0,
+    "error": "missing env: DESIGNARENA_API_KEY",
+    "ms": 0
+  },
+  {
+    "id": "designarena-tts",
+    "status": "skipped",
+    "count": 0,
+    "error": "missing env: DESIGNARENA_API_KEY",
+    "ms": 0
+  },
+  {
+    "id": "designarena-music",
+    "status": "skipped",
+    "count": 0,
+    "error": "missing env: DESIGNARENA_API_KEY",
+    "ms": 0
+  },
+  {
+    "id": "crux",
+    "status": "ok",
+    "count": 58,
+    "ms": 1211
+  },
+  {
+    "id": "tranco",
+    "status": "ok",
+    "count": 67,
+    "ms": 3811
+  },
+  {
+    "id": "statcounter",
+    "status": "ok",
+    "count": 120,
+    "ms": 284
+  },
+  {
+    "id": "cloudflare",
+    "status": "ok",
+    "count": 77,
+    "ms": 358
+  },
+  {
+    "id": "openrouter",
+    "status": "ok",
+    "count": 61,
+    "ms": 177
+  },
+  {
+    "id": "wikipedia",
+    "status": "ok",
+    "count": 1054,
+    "ms": 17278
+  },
+  {
+    "id": "itunes",
+    "status": "ok",
+    "count": 13,
+    "ms": 574
+  }
+]
