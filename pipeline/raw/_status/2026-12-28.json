@@ -1,0 +1,237 @@
+[
+  {
+    "id": "arena-text",
+    "status": "ok",
+    "count": 8513,
+    "ms": 1523
+  },
+  {
+    "id": "arena-text-style",
+    "status": "ok",
+    "count": 7790,
+    "ms": 935
+  },
+  {
+    "id": "arena-legacy",
+    "status": "skipped",
+    "count": 0,
+    "error": "static source (imported by script)",
+    "ms": 0
+  },
+  {
+    "id": "arena-coding",
+    "status": "ok",
+    "count": 7606,
+    "ms": 623
+  },
+  {
+    "id": "arena-coding-raw",
+    "status": "ok",
+    "count": 8085,
+    "ms": 691
+  },
+  {
+    "id": "arena-webdev",
+    "status": "ok",
+    "count": 1287,
+    "ms": 131
+  },
+  {
+    "id": "arena-t2i",
+    "status": "ok",
+    "count": 1034,
+    "ms": 109
+  },
+  {
+    "id": "arena-image-edit",
+    "status": "ok",
+    "count": 698,
+    "ms": 101
+  },
+  {
+    "id": "arena-t2v",
+    "status": "ok",
+    "count": 562,
+    "ms": 87
+  },
+  {
+    "id": "arena-i2v",
+    "status": "ok",
+    "count": 565,
+    "ms": 94
+  },
+  {
+    "id": "epoch-eci",
+    "status": "ok",
+    "count": 292,
+    "ms": 124
+  },
+  {
+    "id": "epoch-terminalbench",
+    "status": "failed",
+    "count": 0,
+    "error": "refusing to replace 202 items with 139 (format change?)",
+    "ms": 96
+  },
+  {
+    "id": "epoch-swebench",
+    "status": "ok",
+    "count": 35,
+    "ms": 3
+  },
+  {
+    "id": "epoch-metr",
+    "status": "ok",
+    "count": 45,
+    "ms": 4
+  },
+  {
+    "id": "epoch-vending",
+    "status": "ok",
+    "count": 75,
+    "ms": 2
+  },
+  {
+    "id": "epoch-apex",
+    "status": "ok",
+    "count": 75,
+    "ms": 2
+  },
+  {
+    "id": "epoch-osworld",
+    "status": "ok",
+    "count": 20,
+    "ms": 2
+  },
+  {
+    "id": "epoch-osworld2",
+    "status": "ok",
+    "count": 16,
+    "ms": 1
+  },
+  {
+    "id": "swebench",
+    "status": "ok",
+    "count": 47,
+    "ms": 184
+  },
+  {
+    "id": "aider-edit",
+    "status": "ok",
+    "count": 96,
+    "ms": 123
+  },
+  {
+    "id": "aider-polyglot",
+    "status": "ok",
+    "count": 66,
+    "ms": 44
+  },
+  {
+    "id": "livebench-coding",
+    "status": "failed",
+    "count": 0,
+    "error": "HTTP 404 for https://raw.githubusercontent.com/LiveBench/LiveBench/main/livebench/common.py (404: Not Found)",
+    "ms": 137
+  },
+  {
+    "id": "osworld",
+    "status": "ok",
+    "count": 37,
+    "ms": 572
+  },
+  {
+    "id": "tau2",
+    "status": "ok",
+    "count": 92,
+    "ms": 986
+  },
+  {
+    "id": "vbench",
+    "status": "ok",
+    "count": 75,
+    "ms": 229
+  },
+  {
+    "id": "tts-arena",
+    "status": "ok",
+    "count": 44,
+    "ms": 720
+  },
+  {
+    "id": "music-arena",
+    "status": "ok",
+    "count": 185,
+    "ms": 2603
+  },
+  {
+    "id": "designarena-image",
+    "status": "skipped",
+    "count": 0,
+    "error": "missing env: DESIGNARENA_API_KEY",
+    "ms": 0
+  },
+  {
+    "id": "designarena-video",
+    "status": "skipped",
+    "count": 0,
+    "error": "missing env: DESIGNARENA_API_KEY",
+    "ms": 0
+  },
+  {
+    "id": "designarena-tts",
+    "status": "skipped",
+    "count": 0,
+    "error": "missing env: DESIGNARENA_API_KEY",
+    "ms": 0
+  },
+  {
+    "id": "designarena-music",
+    "status": "skipped",
+    "count": 0,
+    "error": "missing env: DESIGNARENA_API_KEY",
+    "ms": 0
+  },
+  {
+    "id": "crux",
+    "status": "ok",
+    "count": 58,
+    "ms": 1173
+  },
+  {
+    "id": "tranco",
+    "status": "ok",
+    "count": 67,
+    "ms": 3535
+  },
+  {
+    "id": "statcounter",
+    "status": "ok",
+    "count": 120,
+    "ms": 436
+  },
+  {
+    "id": "cloudflare",
+    "status": "ok",
+    "count": 78,
+    "ms": 573
+  },
+  {
+    "id": "openrouter",
+    "status": "ok",
+    "count": 89,
+    "ms": 158
+  },
+  {
+    "id": "wikipedia",
+    "status": "ok",
+    "count": 1054,
+    "ms": 15608
+  },
+  {
+    "id": "itunes",
+    "status": "ok",
+    "count": 13,
+    "ms": 541
+  }
+]
